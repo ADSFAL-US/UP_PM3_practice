@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# VS Code / editors
+.vscode/*.log
+*.code-workspace
+
+# Secrets & env
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / temp
+build/
+dist/
+tmp/
+*.log
